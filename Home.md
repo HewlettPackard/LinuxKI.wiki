@@ -1,1 +1,1 @@
-Welcome to the LinuxKI wiki!
+[[https://github.com/HewlettPackard/LinuxKI/blob/master/images/linuxKI_wide.jpg]]
