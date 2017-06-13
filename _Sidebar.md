@@ -3,3 +3,4 @@
   * [Barrier Writes](https://github.com/HewlettPackard/LinuxKI/wiki/Barrier-Writes)
   * [Power vs. Performance](https://github.com/HewlettPackard/LinuxKI/wiki/Power-vs-Performance)
   * [Unaligned Direct IO](https://github.com/HewlettPackard/LinuxKI/wiki/Unaligned-Direct-IO)
+  * [NUMA Balancing](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Balancing)
