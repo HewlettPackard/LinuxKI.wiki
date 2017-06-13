@@ -4,5 +4,10 @@
 
 Latest LinuxKI version: 5.1
 
-For additional details, please refer to the following documents:
+For additional information, please refer to the following documents:
 
+[LinuxKI Quick Reference Guide](https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/LinuxKI_QuickRefGuide.pdf)
+\
+[LinuxKI Frequently Asked Questions](https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/LinuxKI_FAQ.pdf)
+\
+[LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/LinuxKI_MasterClass.pdf)
