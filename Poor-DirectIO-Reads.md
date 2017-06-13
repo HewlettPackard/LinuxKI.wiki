@@ -143,4 +143,4 @@ Another workaround existed for Linux distributions that follow the 3.16 behavior
 
 ### Solution
 
-To resolve the problem, upgrade to RHEL 7.3 or to a Linux kernel based on version 4.3 or later behavior
+To resolve the problem, upgrade to RHEL 7.2 or to a Linux kernel based on version 4.3 or later behavior
