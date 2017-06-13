@@ -9,3 +9,4 @@
   * [Semaphore Lock Scaling](https://github.com/HewlettPackard/LinuxKI/wiki/Semaphore-Lock-Scaling)
   * [Tasklet IRQs](https://github.com/HewlettPackard/LinuxKI/wiki/Tasklet-IRQs)
   * [Unterminated ixgbe NICs](https://github.com/HewlettPackard/LinuxKI/wiki/Unterminated-ixgbe-NICs)
+  * [Poor Direct IO Reads](https://github.com/HewlettPackard/LinuxKI/wiki/Poor-DirectIO-Reads)
