@@ -5,3 +5,4 @@
   * [Unaligned Direct IO](https://github.com/HewlettPackard/LinuxKI/wiki/Unaligned-Direct-IO)
   * [NUMA Balancing](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Balancing)
   * [NUMA Off](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Off)
+  * [SAP DB2 semget](https://github.com/HewlettPackard/LinuxKI/wiki/SAP-DB2-semget)
