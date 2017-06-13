@@ -6,3 +6,4 @@
   * [NUMA Balancing](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Balancing)
   * [NUMA Off](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Off)
   * [SAP DB2 semget](https://github.com/HewlettPackard/LinuxKI/wiki/SAP-DB2-semget)
+  * [Semaphore Lock Scaling](https://github.com/HewlettPackard/LinuxKI/wiki/Semaphore-Lock-Scaling)
