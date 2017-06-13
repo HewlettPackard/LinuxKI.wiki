@@ -2,5 +2,7 @@
 
 **Welcome to the LinuxKI Wiki!!**
 
+Latest LinuxKI version: 5.1
+
 For additional details, please refer to the following documents:
 
