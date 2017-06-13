@@ -1,1 +1,1 @@
-[[https://github.com/HewlettPackard/LinuxKI/blob/master/images/linuxKI_wide.jpg]]
+[[https://github.com/HewlettPackard/LinuxKI/blob/master/images/linuxKI_wide_lg.jpg]]
