@@ -8,3 +8,4 @@
   * [SAP DB2 semget](https://github.com/HewlettPackard/LinuxKI/wiki/SAP-DB2-semget)
   * [Semaphore Lock Scaling](https://github.com/HewlettPackard/LinuxKI/wiki/Semaphore-Lock-Scaling)
   * [Tasklet IRQs](https://github.com/HewlettPackard/LinuxKI/wiki/Tasklet-IRQs)
+  * [Unterminated ixgbe NICs](https://github.com/HewlettPackard/LinuxKI/wiki/Unterminated-ixgbe-NICs)
