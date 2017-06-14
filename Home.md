@@ -16,3 +16,8 @@ Version 5.1   (06/13/2017)
 [LinuxKI Frequently Asked Questions](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_FAQ.pdf)
 \
 [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf)
+
+
+### Questions or Issues?
+
+Contact Mark Ray at mark.ray@hpe.com
