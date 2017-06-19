@@ -11,3 +11,4 @@
   * [Tasklet IRQs](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/taskletIRQs.htm)
   * [Unterminated ixgbe NICs](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/UnterminatedIxgbe.htm)
   * [Poor Direct IO Reads](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/XfsDirectIOReadPerf.htm)
+  * [RHEL 7.3 Multipath round-robin bug](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/multipath_bug.htm)
