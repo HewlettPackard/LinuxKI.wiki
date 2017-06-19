@@ -2,13 +2,13 @@ LinuxKI Warnings are detected by the LinuxKI Kparse report (kiinfo -kparse) by l
 
 You can find more information on each of the warnings below:
 
-  * [Barrier Writes](https://github.com/HewlettPackard/LinuxKI/wiki/Barrier-Writes)
-  * [Power vs. Performance](https://github.com/HewlettPackard/LinuxKI/wiki/Power-vs-Performance)
-  * [Unaligned Direct IO](https://github.com/HewlettPackard/LinuxKI/wiki/Unaligned-Direct-IO)
-  * [NUMA Balancing](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Balancing)
-  * [NUMA Off](https://github.com/HewlettPackard/LinuxKI/wiki/NUMA-Off)
-  * [SAP DB2 semget](https://github.com/HewlettPackard/LinuxKI/wiki/SAP-DB2-semget)
-  * [Semaphore Lock Scaling](https://github.com/HewlettPackard/LinuxKI/wiki/Semaphore-Lock-Scaling)
-  * [Tasklet IRQs](https://github.com/HewlettPackard/LinuxKI/wiki/Tasklet-IRQs)
-  * [Unterminated ixgbe NICs](https://github.com/HewlettPackard/LinuxKI/wiki/Unterminated-ixgbe-NICs)
-  * [Poor Direct IO Reads](https://github.com/HewlettPackard/LinuxKI/wiki/Poor-DirectIO-Reads)
+  * [Barrier Writes](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/BarrierWritesOracleASM.htm)
+  * [Power vs. Performance](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/power_vs_perf.htm)
+  * [Unaligned Direct IO](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/OracleLGWRwithXFS.htm)
+  * [NUMA Balancing](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/numa_balancing.htm)
+  * [NUMA Off](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/numa_off.htm)
+  * [SAP DB2 semget](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/SAPDB2semget.htm)
+  * [Semaphore Lock Scaling](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/SemaphoreScaling.htm)
+  * [Tasklet IRQs](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/taskletIRQs.htm)
+  * [Unterminated ixgbe NICs](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/UnterminatedIxgbe.htm)
+  * [Poor Direct IO Reads](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/XfsDirectIOReadPerf.htm)
