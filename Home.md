@@ -2,7 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 5.1   (06/13/2017)
+Version 5.2   (06/20/2017)
 
 ### LinuxKI Toolset packages
 
