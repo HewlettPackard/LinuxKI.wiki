@@ -20,6 +20,7 @@ The LinuxKI Toolset version 5.4 is now available (05/11/2018). Version 5.4 inclu
   * Change madvise/mmap/mmap2 length argument formatting from decimal to hex
   * Fixed kiinfo coredump when parsing cpuinfo output due to missing “@” character when looking for the GHz speed for kiinfo -live, fixed Global CPU usage (usr/sys% is sometimes off) on main global screen *:Fixed the multipath parsing to understand lines that start with “|-|-“
   * Removed PID stats from CPU window when running kiinfo -live on dumps as this stat is not available with trace dumps.
+
 For more information, be sure to check out the LinuxKI MasterClass:
 
 [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf)
