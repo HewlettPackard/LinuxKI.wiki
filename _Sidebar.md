@@ -1,5 +1,6 @@
 * [LinuxKI Mainpage](Home)  
 * [LinuxKI Basic Documentation](LinuxKI-Basic-Documentation)
+* [LinuxKI 5.4 - New!!](Linux-5.4-New-Features-and-Fixes)
 * [LinuxKI Warnings](LinuxKI-Warnings)
   * [High wait time in md_flush()](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/md_flush.htm)
   * [High BLOCK SoftIRQ times](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/add_random.htm)
