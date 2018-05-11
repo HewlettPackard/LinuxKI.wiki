@@ -3,7 +3,7 @@
 * [LinuxKI Warnings](LinuxKI-Warnings)
   * [High wait time in md_flush()](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/md_flush.htm)
   * [High BLOCK SoftIRQ times](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/add_random.htm)
-  * [Network Latency Tuned profile](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/sk_busy_loop)
+  * [Network Latency Tuned profile](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/sk_busy_loop.htm)
   * [Power vs. Performance](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/power_vs_perf.htm)
   * [Unaligned Direct IO](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/OracleLGWRwithXFS.htm)
   * [NUMA Balancing](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/numa_balancing.htm)
