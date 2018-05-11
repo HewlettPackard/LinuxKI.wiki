@@ -2,7 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 5.4   (05/11/2018)
+Version 5.4   (05/11/2018) - [See What's New!](LinuxKI-5.4-New-Features-and-Fixes)
 
 ### LinuxKI Toolset packages
 
