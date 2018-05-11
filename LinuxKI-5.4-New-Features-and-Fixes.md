@@ -1,4 +1,3 @@
-# LinuxKI Toolset v5.4 Features and Fixes
 The LinuxKI Toolset version 5.4 is now available (05/11/2018). Version 5.4 includes the following changes:
 
 * Added support for Linux kernel through 4.16.3.
