@@ -2,12 +2,12 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 5.3   (08/24/2017)
+Version 5.4   (05/11/2018)
 
 ### LinuxKI Toolset packages
 
-* [LinuxKI RPM package](https://github.com/HewlettPackard/LinuxKI/raw/master/rpms/linuxki-5.3-1.noarch.rpm)
-* [LinuxKI DEB package](https://github.com/HewlettPackard/LinuxKI/raw/master/rpms/linuxki_5.3-1_all.deb)
+* [LinuxKI RPM package](https://github.com/HewlettPackard/LinuxKI/raw/master/rpms/linuxki-5.4-1.noarch.rpm)
+* [LinuxKI DEB package](https://github.com/HewlettPackard/LinuxKI/raw/master/rpms/linuxki_5.4-1_all.deb)
 
 ### Additional documentation
 
