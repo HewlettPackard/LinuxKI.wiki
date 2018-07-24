@@ -6,8 +6,7 @@ Version 5.4   (05/11/2018) - [See What's New!](https://github.com/HewlettPackard
 
 ### LinuxKI Toolset packages
 
-* [LinuxKI RPM package](https://github.com/HewlettPackard/LinuxKI/raw/master/rpms/linuxki-5.4-2.noarch.rpm)
-* [LinuxKI DEB package](https://github.com/HewlettPackard/LinuxKI/raw/master/rpms/linuxki_5.4-2_all.deb)
+* Download latest RPM or DEB package on the [Releases page](https://github.com/HewlettPackard/LinuxKI/releases)
 
 ### Additional documentation
 
