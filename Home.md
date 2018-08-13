@@ -2,7 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 5.5   (08/13/2018) - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/tag/v5.5-1)
+Version 5.5   (08/13/2018) - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
