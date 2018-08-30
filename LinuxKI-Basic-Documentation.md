@@ -1,4 +1,4 @@
-# LinuxKI Toolset v5.4
+# LinuxKI Toolset v5.5
 
 The LinuxKI Toolset (or LinuxKI for short) is an opensourced advanced mission critical performance troubleshooting tool for Linux.  It is designed to identify performance issues beyond the typical performance metrics and results in faster root cause for many performance issues. LinuxKI is a kernel tracing toolkit designed to answer two primary questions about the system:
 
@@ -79,7 +79,7 @@ Pre-packaged RPM and DEB files are available at the following on the [Releases P
 
 ### Prerquisites
 
-There are no manadatory pre-requisites.   LinuxKI should install and run on most Linux systems from 2.6.32 through 4.12.8.  
+There are no manadatory pre-requisites.   LinuxKI should install and run on most Linux systems from 2.6.32 through 4.17.6.  
 
 However, if you would like to use the LiKI tracing mechanism (perferred method), you will need the following packages installed to compile the LiKI module from source code:
 
@@ -111,10 +111,10 @@ You can also use your favorite package manager, such as yum.
 You can verify the version of the LinuxKI toolset using rpm or dpkg as follows:
 
      $ rpm --query linuxki
-     linuxki-5.4-1.noarch
+     linuxki-5.5-1.noarch
 
      $ dpkg --status linuxki | grep Version
-     Version: 5.4-1
+     Version: 5.5-1
 
 ### Removing the LinuxKI toolset
 
