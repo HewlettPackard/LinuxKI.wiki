@@ -14,6 +14,7 @@ The LinuxKI Video Series consists of a number of short 3-7 minute videos that ta
 * [Part 12 - Futex Activity Report](https://www.youtube.com/watch?v=bCdKkEgk76c)
 * [Part 13 - Docker Activity Report](https://www.youtube.com/watch?v=hVOKVIiot-s)
 * [Part 14 - Kparse Report](https://www.youtube.com/watch?v=FHSvGbxAMOY)
+* [Part 15 - Curses-based UI](https://www.youtube.com/watch?v=wXG295NwNPI&t=8s)
 
 Be sure to check out the LinuxKI Channel on [YouTube](https://www.youtube.com/channel/UC_5GvmZ6eVVgAd0nGZ9BgZQ), or just search for "LinuxKI", and watch for more videos in the future!
 
