@@ -10,6 +10,8 @@ Version 5.9   (03/26/2019) - [See What's New!](https://github.com/HewlettPackard
 
 ### Additional documentation
 
+[LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
+\
 [LinuxKI Quick Reference Guide](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_QuickRefGuide.pdf)
 \
 [LinuxKI Frequently Asked Questions](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_FAQ.pdf)
