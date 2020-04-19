@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 6.0-2   (02/10/2020)
-* This release fixes 2 Security Issues CVE-2020-7208 and CVE-2020-7209.  For more on the Security issues, click here! [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+Version 6.1-1   (04/19/2020)
+*  Add support for Linux Kernels through 5.6.4 and for RHEL 8.2 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
