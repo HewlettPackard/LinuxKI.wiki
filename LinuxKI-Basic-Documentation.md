@@ -48,7 +48,7 @@ LinuxKI analyzes the kernel trace data in different and often unique ways to hel
        CPU                                 3.622297
     lseek                79808   7980.7    0.029498   0.000000   0.000012       0
 
-LinuxKI is designed to be easy to install, collect data, and generate reports.   It runs on Linux kernels 2.6.32 or later running on x86_64 and arm64 platforms. It collects low-level detailed traces reflecting the behavior of the running workload, which can be analyzed online or bundled along with configuration and other performance data into a single gzip file suitable for transfer and offline analysis.  
+LinuxKI is designed to be easy to install, collect data, and generate reports.   It runs on Linux kernels 2.6.32 or later running on x86_64 platforms. It collects low-level detailed traces reflecting the behavior of the running workload, which can be analyzed online or bundled along with configuration and other performance data into a single gzip file suitable for transfer and offline analysis.  
 
 LinuxKI only enables key tracepoints in the performance paths, such as scheduler events, system call events, block I/O events, interrupt events, and CPU profiling events.   It has the ability to collect system and user stack traces during sched_switch events and CPU profiling events, and much more.   LinuxKI can analyze the detailed trace data in many different ways - per-PID, per-device, per-HBA path, per-CPU, per-LDOM, per-interrupt, per-Docker container, and much more.  
 
@@ -77,11 +77,11 @@ The following documentation provides a brief overview for downloading and instal
 Pre-packaged RPM and DEB files are available at the following on the [Releases Page].(https://github.com/HewlettPackard/LinuxKI/releases)
 
 
-### Prerquisites
+### Prerequisites
 
-There are no manadatory pre-requisites.   LinuxKI should install and run on most Linux systems from 2.6.32 through 5.6.4.  
+There are no mandatory prerequisites.   LinuxKI should install and run on most Linux systems from 2.6.32 through 5.6.4.  
 
-However, if you would like to use the LiKI tracing mechanism (perferred method), you will need the following packages installed to compile the LiKI module from source code:
+However, if you would like to use the LiKI tracing mechanism (preferred method), you will need the following packages installed to compile the LiKI module from source code:
 
 * kernel-devel
 * kernel-headers
@@ -149,4 +149,4 @@ After data collection, a default set of reports can be generated as follows:
 
     $ kiall -r         # -r option creates a nodename/timestamp directory structure
     
-Most of the generated reports are text based and can be viewed with a standed editor or text viewer.
+Most of the generated reports are text based and can be viewed with a standard editor or text viewer.
