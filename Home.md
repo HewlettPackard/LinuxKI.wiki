@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 6.1-1   (04/19/2020)
-*  Add support for Linux Kernels through 5.6.4 and for RHEL 8.2 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+Version 6.2-1   (10/16/2020)
+*  Add support for Linux Kernels through 5.8.14 and for Centos 8.2 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
