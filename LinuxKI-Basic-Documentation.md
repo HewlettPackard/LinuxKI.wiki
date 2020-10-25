@@ -79,7 +79,7 @@ Pre-packaged RPM and DEB files are available at the following on the [Releases P
 
 ### Prerequisites
 
-There are no mandatory prerequisites.   LinuxKI should install and run on most Linux kernels from 2.6.32 through 5.6.4.  
+There are no mandatory prerequisites.   LinuxKI should install and run on most Linux kernels from 2.6.32 through 5.8.14.  
 
 However, if you would like to use the LiKI tracing mechanism (preferred method), you will need the following packages installed to compile the LiKI module from source code:
 
