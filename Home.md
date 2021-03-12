@@ -2,7 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 7.0-1   (March 12, 2021)
+LinuxKI for Windows?   Absolutely!   Linux 7.0 is now available!  (March 12, 2021)
 *  LinuxKI 7.0 has been enhanced to read Windows ETL trace files.   For more information, be sure to check out Section 12 of the [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf).   
 *  Version 7.0 also supports Linux kernels through 5.9.16 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
