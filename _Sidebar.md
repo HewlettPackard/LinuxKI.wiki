@@ -1,6 +1,6 @@
 * [LinuxKI Mainpage](Home)  
 * [LinuxKI Basic Documentation](LinuxKI-Basic-Documentation)
-* [LinuxKI 6.2 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+* [LinuxKI 7.0 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 * [LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
 * [LinuxKI Warnings](LinuxKI-Warnings)
   * [Side-Channel Attack mitigation](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/sca_vuln.htm)
