@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-Version 6.2-1   (10/16/2020)
-*  Add support for Linux Kernels through 5.8.14 and for Centos 8.2 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+Version 7.0-1   (March 12, 2021)
+*  LinuxKI 7.0 has been enhanced to read Windows ETL trace files.   For more information, be sure to check out Section 12 of the [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf).   Version 7.0 also supports Linux kernels through 5.9.16 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
