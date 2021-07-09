@@ -3,7 +3,7 @@
 * [LinuxKI 7.1 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 * [LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
 * [LinuxKI Warnings](LinuxKI-Warnings)
-  * [Performance degradation on Microsoft Windows due to TCP interrupt timeouts](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/tcp_timeouts)
+  * [Performance degradation on Microsoft Windows due to TCP interrupt timeouts](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/tcp_timeouts.htm)
   * [Microsoft SQLServer scaling issues caused by SQL auto statistics](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/sql_stats.htm)
   * [Excessive page faults on KVM host](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/kvm_pagefaults.htm)
   * [Large IOs (>1MB) causing performance degradation on servers with PCIe Smart Array Controllers](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/cache_bypass.htm)
