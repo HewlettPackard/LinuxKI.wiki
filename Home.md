@@ -2,9 +2,9 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI for Windows?   Absolutely!   LinuxKI 7.0 is now available!  (March 12, 2021)
-*  With version 7.0, LinuxKI can now read Windows ETL trace files, bringing the power and rich features of LinuxKI to analyze Windows ETL trace data the same way LinuxKI data is analyzed. For more information, be sure to check out Section 12 of the [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf).   
-*  Version 7.0 also supports Linux kernels through 5.9.16 and other fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.1 is now available.  (July 9, 2021)   Absolutely!   
+*  Version 7.1, adds a number of new enhancements for the Windows features of LinuxKI, known as WinKI, including enhanced reporting and new Kparse warnings.  For more information on WinKI, be sure to check out Section 12 of the [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf).   
+*  Version 7.1 also includes a number of new kparse warning for Linux, new memory DIMM information, and a number of bug fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
