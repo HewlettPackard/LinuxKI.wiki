@@ -2,9 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI version 7.1 is now available.  (July 9, 2021)  
-*  Version 7.1, adds a number of new enhancements for the Windows features of LinuxKI, known as WinKI, including enhanced reporting and new Kparse warnings.  For more information on WinKI, be sure to check out Section 12 of the [LinuxKI MasterClass](https://github.com/HewlettPackard/LinuxKI/raw/master/documentation/LinuxKI_MasterClass.pdf).   
-*  Version 7.1 also includes a number of new kparse warning for Linux, new memory DIMM information, and a number of bug fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.2 is now available.  (November 9, 2021)  
+*  Version 7.2 includes some minor fixes and enhancements [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
