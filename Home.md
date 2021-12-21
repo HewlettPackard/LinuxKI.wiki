@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI version 7.2 is now available.  (November 9, 2021)  
-*  Version 7.2 includes some minor fixes and enhancements [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.3 is now available.  (December 21, 2021)  
+*  Version 7.3 includes changes to support Linux kernels through 5.14.21 [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
