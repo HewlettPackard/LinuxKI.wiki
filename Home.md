@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI version 7.5 is now available.  (October 14, 2022)  
-*  Version 7.5 includes changes to work with Linux kernels through 5.19.15 and the RL300 ARM-based server  [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.6 is now available.  (February 24, 2023)  
+*  Version 7.6 includes changes to work with Linux kernels through 6.1.12 and RHEL 9.1   For other enhancements and fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
