@@ -7,7 +7,7 @@ LinuxKI version 7.8 is now available.  (November 9, 2023)
 
 ### LinuxKI Toolset packages
 
-* Download latest RPM or DEB package on the [Releases page](https://github.com/HewlettPackard/LinuxKI/releases)
+* Download latest RPM or DEB package on the [Releases page](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### Additional documentation
 
