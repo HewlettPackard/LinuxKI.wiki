@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI version 7.7 is now available.  (July 29, 2023)  
-*  Version 7.7 includes changes to work with Linux kernels through 6.4.3, RHEL 9.2, and SLES 15 SP5.     For other enhancements and fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.8 is now available.  (November 9, 2023)  
+*  Version 7.8 now formats NVIDIA GPU ioctl() calls and now works with Openshift/Kubernetes containers as well as Docker containers.  For other enhancements and fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
