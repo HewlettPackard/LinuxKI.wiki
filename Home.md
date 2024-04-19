@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI version 7.8 is now available.  (November 9, 2023)  
-*  Version 7.8 now formats NVIDIA GPU ioctl() calls and now works with Openshift/Kubernetes containers as well as Docker containers.  For other enhancements and fixes [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.9 is now available.  (April 19, 2024)  
+*  Version 7.9 now support Linux kernel version 6.5.13 and RHEL 9.3.  Enhancements include decoding KVM, Device Multipath (DM) and SG_IO (SCIO) ioctl commands.  Version 7.9 also include a number of fixes and enhancements for WinKI.  For a complete list - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
