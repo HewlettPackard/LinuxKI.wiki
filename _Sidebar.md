@@ -3,7 +3,7 @@
 * [LinuxKI 7.9 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 * [LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
 * [LinuxKI Warnings](LinuxKI-Warnings)
-  * [​​​​High System CPU utilization during memory allocations, dealolocations, and page faults](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/large_numa_node.htm)
+  * [​​​​High System CPU utilization during memory allocations, deallocations, and page faults](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/large_numa_node.htm)
   * [​​​​RunQ delays for critical processes can impact performance in a variety of ways](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/runq_delays.htm)
   * [Performance degradation on Microsoft Windows due to TCP interrupt timeouts](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/tcp_timeouts.htm)
   * [Microsoft SQLServer scaling issues caused by SQL auto statistics](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/sql_stats.htm)
