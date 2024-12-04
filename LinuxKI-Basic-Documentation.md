@@ -48,7 +48,7 @@ LinuxKI analyzes the kernel trace data in different and often unique ways to hel
        CPU                                 3.622297
     lseek                79808   7980.7    0.029498   0.000000   0.000012       0
 
-LinuxKI is designed to be easy to install, collect data, and generate reports.   It runs on Linux kernels 2.6.32 through 6.5.13 running on x86_64, aarch64 (ARM64), and ppc64le (PowerPC) platforms. It collects low-level detailed traces reflecting the behavior of the running workload, which can be analyzed online or bundled along with configuration and other performance data into a single gzip file suitable for transfer and offline analysis.  
+LinuxKI is designed to be easy to install, collect data, and generate reports.   It runs on Linux kernels 2.6.32 through 6.8.13 running on x86_64, aarch64 (ARM64), and ppc64le (PowerPC) platforms. It collects low-level detailed traces reflecting the behavior of the running workload, which can be analyzed online or bundled along with configuration and other performance data into a single gzip file suitable for transfer and offline analysis.  
 
 LinuxKI only enables key tracepoints in the performance paths, such as scheduler events, system call events, block I/O events, interrupt events, and CPU profiling events.   It has the ability to collect system and user stack traces during sched_switch events and CPU profiling events, and much more.   LinuxKI can analyze the detailed trace data in many different ways - per-PID, per-device, per-HBA path, per-CPU, per-LDOM, per-interrupt, per-Docker container, and much more.  
 
