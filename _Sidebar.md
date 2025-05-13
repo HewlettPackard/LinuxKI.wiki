@@ -3,6 +3,8 @@
 * [LinuxKI 7.11 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 * [LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
 * [LinuxKI Warnings](LinuxKI-Warnings)
+  * [Suspect SOS_BLOCKALLOCPARTIALLIST spinlock contention](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/memblock_alloc.htm)
+  * [Performance degradation due incorrect clocksource](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/clocksource.htm)
   * [​​​​High System CPU utilization during memory allocations, deallocations, and page faults](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/large_numa_node.htm)
   * [​​​​RunQ delays for critical processes can impact performance in a variety of ways](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/runq_delays.htm)
   * [Performance degradation on Microsoft Windows due to TCP interrupt timeouts](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/tcp_timeouts.htm)
