@@ -2,8 +2,8 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI version 7.10 is now available.  (October 14, 2024)  
-*  Version 7.10 now supports Linux kernel version through 6.8.13.  Enhancements include the new continuous logging feature and Oracle Wait Event statistics - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+LinuxKI version 7.11 is now available.  (May 13, 2025)  
+*  Version 7.11 now supports Linux kernel version through 6.14.  Enhancements include the new -F option for runki to capture Hardclock events every N times per second (default 100). Also, some Advanced CPU Metrics are captured for AMD processors, specifically SMI count and CPU Frequency.  For other enhancements and fixes - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
 ### LinuxKI Toolset packages
 
