@@ -2,6 +2,8 @@ LinuxKI Warnings are detected by the LinuxKI Kparse report (kiinfo -kparse) by l
 
 You can find more information on each of the warnings below:
 
+  * [Benefits and Costs of KVM Halt Polling](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/kvm_halt_poll.htm)
+  * [Heavy spinlock contention using mq-deadline IO scheduler with high IOPS](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/mqdeadline.htm)
   * [Suspect SOS_BLOCKALLOCPARTIALLIST spinlock contention](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/memblock_alloc.htm)
   * [Performance degradation due incorrect clocksource](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/clocksource.htm)
   * [High System CPU utilization during memory allocations, deallocations, and page faults](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/large_numa_node.htm)
