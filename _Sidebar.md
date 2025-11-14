@@ -3,6 +3,8 @@
 * [LinuxKI 7.12 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 * [LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
 * [LinuxKI Warnings](LinuxKI-Warnings)
+  * [Benefits and Costs of KVM Halt Polling](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/kvm_halt_poll.htm)
+  * [Heavy spinlock contention using mq-deadline IO scheduler with high IOPS](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/mqdeadline.htm)
   * [Suspect SOS_BLOCKALLOCPARTIALLIST spinlock contention](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/memblock_alloc.htm)
   * [Performance degradation due incorrect clocksource](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/clocksource.htm)
   * [​​​​High System CPU utilization during memory allocations, deallocations, and page faults](http://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/large_numa_node.htm)
