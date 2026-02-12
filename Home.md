@@ -2,10 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI 7.12 is now available as on November 14, 2025. It fixes below incidents among others.
-
-* [Hard LOCKUP occurs with LinuxKI running on Linux kernel version > 5.1 and serial console enabled](https://github.com/HewlettPackard/LinuxKI/issues/89)
-* [Missing ENDBR: kallsyms_lookup_name crash](https://github.com/HewlettPackard/LinuxKI/issues/88)
+LinuxKI v8.0 is now available as on February 12, 2026. It now supports Linux kernel versions through 6.17 and supports KVM guest features.
 
 
 For other enhancements and fixes - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
