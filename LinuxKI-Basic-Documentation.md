@@ -1,4 +1,4 @@
-# LinuxKI Toolset v7.12
+# LinuxKI Toolset v8.0
 
 The LinuxKI Toolset (or LinuxKI for short) is an opensourced advanced mission critical performance troubleshooting tool for Linux.  It is designed to identify performance issues beyond the typical performance metrics and results in faster root cause for many performance issues. LinuxKI is a kernel tracing toolkit designed to answer two primary questions about the system:
 
@@ -48,7 +48,7 @@ LinuxKI analyzes the kernel trace data in different and often unique ways to hel
        CPU                                 3.622297
     lseek                79808   7980.7    0.029498   0.000000   0.000012       0
 
-LinuxKI is designed to be easy to install, collect data, and generate reports.   It runs on Linux kernels 2.6.32 through 6.14 running on x86_64, aarch64 (ARM64), and ppc64le (PowerPC) platforms. It collects low-level detailed traces reflecting the behavior of the running workload, which can be analyzed online or bundled along with configuration and other performance data into a single gzip file suitable for transfer and offline analysis.  
+LinuxKI is designed to be easy to install, collect data, and generate reports.   It runs on Linux kernels 2.6.32 through 6.17 running on x86_64, aarch64 (ARM64), and ppc64le (PowerPC) platforms. It collects low-level detailed traces reflecting the behavior of the running workload, which can be analyzed online or bundled along with configuration and other performance data into a single gzip file suitable for transfer and offline analysis.  
 
 LinuxKI only enables key tracepoints in the performance paths, such as scheduler events, system call events, block I/O events, interrupt events, and CPU profiling events.   It has the ability to collect system and user stack traces during sched_switch events and CPU profiling events, and much more.   LinuxKI can analyze the detailed trace data in many different ways - per-PID, per-device, per-HBA path, per-CPU, per-LDOM, per-interrupt, per-Docker container, and much more.  
 
@@ -79,7 +79,7 @@ Pre-packaged RPM and DEB files are available at the following on the [Releases P
 
 ### Prerequisites
 
-There are no mandatory prerequisites.   LinuxKI should install and run on most Linux kernels from 2.6.32 through 6.14.  
+There are no mandatory prerequisites.   LinuxKI should install and run on most Linux kernels from 2.6.32 through 6.17.  
 
 However, if you would like to use the LiKI tracing mechanism (preferred method), you will need the following packages installed to compile the LiKI module from source code:
 
@@ -113,10 +113,10 @@ You can also use your favorite package manager, such as yum.
 You can verify the version of the LinuxKI toolset using rpm or dpkg as follows:
 
      $ rpm --query linuxki
-     linuxki-7.12-1.noarch
+     linuxki-8.0-1.noarch
 
      $ dpkg --status linuxki | grep Version
-     Version: 7.12-1
+     Version: 8.0-1
 
 ### Removing the LinuxKI toolset
 
