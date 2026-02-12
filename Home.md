@@ -2,8 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI v8.0 is now available as on February 12, 2026. It now supports Linux kernel versions through 6.17 and supports KVM guest features.
-
+LinuxKI v8.0 is now available as of February 12, 2026. It now supports Linux kernel versions through 6.17.   Version 8.0 also introduces new KVM guest VM reporting features when data is collected on a KVM Host.  
 
 For other enhancements and fixes - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
