@@ -23,4 +23,4 @@ For other enhancements and fixes - [See What's New!](https://github.com/HewlettP
 
 ### Questions or Issues?
 
-Contact Mark Ray at mark.ray@hpe.com OR Rahul Kulkarni at rahul.kulkarni@hpe.com 
+Contact Mark Ray at mray30188@gmail.com OR Rahul Kulkarni at rahul.kulkarni@hpe.com 
