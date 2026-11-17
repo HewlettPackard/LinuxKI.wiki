@@ -2,7 +2,7 @@
 
 ## Welcome to the LinuxKI Wiki!!
 
-LinuxKI v8.0 is now available as of February 12, 2026. It now supports Linux kernel versions through 6.17.   Version 8.0 also introduces new KVM guest VM reporting features when data is collected on a KVM Host.  
+LinuxKI v8.1 is now available as of November 17, 2026. It now supports Linux kernel versions through 7.3. Version 8.1 also adds a fix for Windows Server 2025 (WinKI), where the `wmic` command is no longer available.  
 
 For other enhancements and fixes - [See What's New!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 
@@ -23,4 +23,4 @@ For other enhancements and fixes - [See What's New!](https://github.com/HewlettP
 
 ### Questions or Issues?
 
-Contact Mark Ray at mray30188@gmail.com OR Rahul Kulkarni at rahul.kulkarni@hpe.com 
+Contact Rahul Kulkarni at rahul.kulkarni@hpe.com OR Mark Ray at mray30188@gmail.com  
