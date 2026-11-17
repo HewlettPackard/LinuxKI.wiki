@@ -1,6 +1,6 @@
 * [LinuxKI Mainpage](Home)  
 * [LinuxKI Basic Documentation](LinuxKI-Basic-Documentation)
-* [LinuxKI 8.0 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
+* [LinuxKI 8.1 - New!!](https://github.com/HewlettPackard/LinuxKI/releases/latest)
 * [LinuxKI Video Series](https://github.com/HewlettPackard/LinuxKI/wiki/LinuxKI-Video-Series)
 * [LinuxKI Warnings](LinuxKI-Warnings)
   * [System Management Interrupts (SMI)](https://htmlpreview.github.io/?https://github.com/HewlettPackard/LinuxKI/blob/master/documentation/SMI.htm)
