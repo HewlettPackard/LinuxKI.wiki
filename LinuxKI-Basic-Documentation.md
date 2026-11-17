@@ -113,10 +113,10 @@ You can also use your favorite package manager, such as yum.
 You can verify the version of the LinuxKI toolset using rpm or dpkg as follows:
 
      $ rpm --query linuxki
-     linuxki-8.0-1.noarch
+     linuxki-8.1-1.noarch
 
      $ dpkg --status linuxki | grep Version
-     Version: 8.0-1
+     Version: 8.1-1
 
 ### Removing the LinuxKI toolset
 
